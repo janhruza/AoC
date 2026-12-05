@@ -1,8 +1,8 @@
 """
 Day 4: Perilous Pier
 
-Figure out the fewest number of instructions required to reprint each barcode in the list.
-What is the total number of required instructions?
+Find the shortest repeating instruction sequence needed to
+reproduce damaged container barcodes containing wildcards (?).
 
 """
 

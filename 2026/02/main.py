@@ -1,3 +1,11 @@
+"""
+Day 2: Fulminating Farmland
+
+Simulate a robot moving forward along a 6-color cycle to calculate total
+travel distance (and maximize it by greedily reordering instructions).
+
+"""
+
 import sys
 from collections import Counter
 

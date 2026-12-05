@@ -1,5 +1,9 @@
 """
-AoC 2026 day 3
+Day 3: Foggy Forest
+
+Count all grid-aligned and arbitrarily rotated squares formed by
+four trees (#) at their corners on a 2D forest map.
+
 """
 
 import sys

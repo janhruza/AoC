@@ -1,3 +1,11 @@
+"""
+Day 1: Dusty Shed
+
+Find the three most common and three least common container ID numbers in the
+warehouse inventory list and multiply each triplet together.
+
+"""
+
 import sys
 
 def part1(data:str):
