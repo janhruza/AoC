@@ -364,4 +364,5 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # advent of code files
-*input.txt*
+input.txt
+test.txt
